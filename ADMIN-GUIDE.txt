@@ -1,0 +1,30 @@
+FDMT ADMIN PANEL — chhoti guide
+================================
+KHOLNA
+  Logo ya footer ki "© FDMT Foundry..." line pe 5 baar jaldi-jaldi tap karo
+  (ya kisi bhi page ke URL ke end me #admin lagao). Pehli baar PIN banao.
+
+EDIT KARNA
+  Edit mode me har text, button, photo, logo pe tap karo -> neeche/beech me box khulta hai.
+  - Text: badlo. *word* likhoge to wo orange highlight hoga.
+  - Button: text, link, rang (orange/steel), size.
+  - Photo: gallery/camera se upload (auto compress). "Chhupao" se hata bhi sakte ho.
+  - Logo: logo pe tap -> logo photo ya brand text.
+  - Hero (top) photo: Settings me ya hero ke khali hisse pe tap.
+  - Phone/WhatsApp/email/address/maps/rang: Settings (⚙).
+  - Upar ka dropdown se doosre pages pe jao. 👁 se preview dekho.
+  Draft is device pe apne aap save hota hai.
+
+PUBLISH (sabko dikhane ke liye) — ⬆ button
+  A) GitHub: repo + token daalo, "GitHub pe publish" — content.json khud update hoti hai.
+  B) File: "content.json download" karo aur hosting me purani content.json ki jagah daal do.
+
+ZIP ME NAYI FILES
+  admin.js (panel) | content.json (saara edit data, publish pe badalti hai)
+  Har page ke <head> me ek script line add hui hai. Baaki design same.
+
+PIN BHOOL GAYE?
+  content.json kholo, "pin":"..." ko "pin":"" kar do aur upload kar do.
+
+NOTE
+  Hero video (hero.mp4) panel se upload nahi hota — wo file hosting me daalni padegi.
